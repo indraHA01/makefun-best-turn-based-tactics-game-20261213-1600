@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline: The Drowning Ford — a turn-based tactics game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070d18; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 480;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65), 0 0 0 1px #22334f;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480" aria-label="Emberline: The Drowning Ford, a turn-based tactics game. Four lantern-wardens cross three flooding fords against ashen husks."></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
